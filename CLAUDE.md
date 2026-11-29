@@ -26,6 +26,7 @@ All work for this learner happens in this repo only. Remote: github.com/manojbal
 - Class-notes topics come from the learner's class notebook and pre-read docx. Teach those only, as hands-on practice, not theory.
 - Ramp difficulty lesson by lesson and give 5-8 questions per lesson (easy, medium, hard).
 - Quiz and practice-problem rule: when the learner brings a quiz or problem, first decide if the topic is KNOWN (already taught or solved in this repo's class notebooks or lessons) or NEW. Known: stay in learn mode, give hints and name the right function, and do not hand over the full solution unless asked. New or not yet studied: first teach the concept in chat with a small different example, then help solve the problem. If unsure, ask the learner whether they have studied it.
+- Keep answers short, to the point and precise: answer only what was asked, a few lines, no extra info or side notes. Give longer explanations only when the learner asks for detail.
 - Current class track: Amazon Sales Data Analysis 1 in `Module_1_NP_PD/notebooks/Session_8_class.ipynb`. At session start read the memory note `project-amazon-sales-class-catchup` for the resume point and lesson plan, stay in learn mode, and continue with the next lesson.
 
 ## Environment
