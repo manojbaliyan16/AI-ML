@@ -27,3 +27,10 @@ After each lesson, explain these in one sentence each, without looking:
 - Series vs DataFrame output, and what reset_index does
 - agg list vs named aggregation
 - merge: what does each join type keep, and what is NaN placement?
+
+## Update 2026-12-01: Visualization class (Visualization_class.ipynb, Amazon_sales_DA_3_merged.ipynb)
+- Agenda: visualization, univariate, bivariate. Learner has read V1 examples and asked many concept questions; Q1-Q6 in Visualization_class.ipynb are still empty.
+- Understood in chat: histogram vs boxplot, bins, seed, normal vs exponential, KDE and density, outliers (3 std and IQR rules), correlation vs causation, barplot (mean per group) vs countplot, why a 0/1 column needs a barplot and not a boxplot, seaborn vs matplotlib vs plotly.
+- Titanic question (age + sex on survival): answer was options 2 and 3. Method: target and column types, then what each plot can show, then check numbers with groupby on ['sex','survived'].
+- Cereal protein bar graph (np.unique or sorted(set) + counts, plt.bar color 'g'): the judge shows an error about `bars`; learner was testing the `bars = plt.bar(...)` and plain-Python versions.
+- Still to do: V1 Q1-Q6, V2 categorical, V3 bivariate (scatter, hue), pd.cut and dt.hour reteach, month_year line plot (cells fixed in the merged notebook).
