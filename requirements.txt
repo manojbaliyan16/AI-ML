@@ -8,3 +8,4 @@ jupyterlab
 ipykernel
 pyarrow
 openpyxl
+plotly
