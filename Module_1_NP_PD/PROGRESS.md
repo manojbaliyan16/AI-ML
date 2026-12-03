@@ -34,3 +34,8 @@ After each lesson, explain these in one sentence each, without looking:
 - Titanic question (age + sex on survival): answer was options 2 and 3. Method: target and column types, then what each plot can show, then check numbers with groupby on ['sex','survived'].
 - Cereal protein bar graph (np.unique or sorted(set) + counts, plt.bar color 'g'): the judge shows an error about `bars`; learner was testing the `bars = plt.bar(...)` and plain-Python versions.
 - Still to do: V1 Q1-Q6, V2 categorical, V3 bivariate (scatter, hue), pd.cut and dt.hour reteach, month_year line plot (cells fixed in the merged notebook).
+
+## Update 2026-12-03: pivot_table quiz problem (Amazon Sales Data_Part2.ipynb)
+- Solved total sales per region two ways: groupby (`groupby(['Region'])[['Sales']].sum().fillna(0)`) and `pd.pivot_table(index, values, aggfunc, fill_value=0)`. Pivot solution cell may still be empty; learner to compare with `.equals`.
+- Learned: single bracket gives Series, double bracket or reset_index or as_index=False gives DataFrame; `sort_index()` sorts rows, `sort_index(axis=1)` sorts columns (groupby and pivot_table already sort the index); pivot_table args and groupby vs pivot_table. Revision notes are in the notebook (IMPORTANT NOTE and Revision summary cells).
+- Still pending: Visualization_class.ipynb V1 Q3-Q6 (Q1, Q2 done), then V2, V3; everything in "Next, in order" above.
