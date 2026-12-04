@@ -4,7 +4,7 @@ All work for this learner happens in this repo only. Remote: github.com/manojbal
 
 ## Layout
 - `Module_1_NP_PD/`
-  - `notebooks/` class notebooks, one per session (`session 4`, `Session_5`, ...) and the learner's own work. The live-class notebook for the current topic is `Session_N_class.ipynb`. Never overwrite the learner's answers in an existing notebook; add a new file for answer keys. Do not commit empty notebooks.
+  - `notebooks/` class notebooks in revision order, named `NN_Topic.ipynb` (`01_NumPy_Session4` ... `13_Probability`, `99_My_Quiz_Problems`). `Module_1_NP_PD/STUDY_MAP.md` is the index: a new notebook takes the next number and gets a row there. The live-class notebook for the current topic is the highest-numbered one. Never overwrite the learner's answers in an existing notebook; add a new file for answer keys. Do not commit empty notebooks.
   - `data/` datasets, never committed (only `.gitkeep` is tracked). `data/amazon_data4/` is the working copy; `data/downloads/` holds raw zips and stray copies. From a notebook in `notebooks/` read data as `../data/amazon_data4/orders.csv`.
   - `docs/` pre-reads and class documents
 - `python/`, `numpy/` topic folders (currently empty placeholders)
@@ -27,7 +27,7 @@ All work for this learner happens in this repo only. Remote: github.com/manojbal
 - Ramp difficulty lesson by lesson and give 5-8 questions per lesson (easy, medium, hard).
 - Quiz and practice-problem rule: when the learner brings a quiz or problem, first decide if the topic is KNOWN (already taught or solved in this repo's class notebooks or lessons) or NEW. Known: stay in learn mode, give hints and name the right function, and do not hand over the full solution unless asked. New or not yet studied: first teach the concept in chat with a small different example, then help solve the problem. If unsure, ask the learner whether they have studied it.
 - Keep answers short, to the point and precise: answer only what was asked, a few lines, no extra info or side notes. Give longer explanations only when the learner asks for detail.
-- Current class track: Amazon Sales Data Analysis 1 in `Module_1_NP_PD/notebooks/Session_8_class.ipynb`. At session start read the memory note `project-amazon-sales-class-catchup` for the resume point and lesson plan, stay in learn mode, and continue with the next lesson.
+- Current class track: Amazon Sales Data Analysis 1 in `Module_1_NP_PD/notebooks/04_Amazon_DA1_Load_Clean_Merge.ipynb`. At session start read the memory note `project-amazon-sales-class-catchup` for the resume point and lesson plan, stay in learn mode, and continue with the next lesson.
 
 ## Environment
 - Venv at `.venv` (Python 3.13), deps in `requirements.txt` (add new ones there). Kernel name: `ai-ml`, display "AI-ML (.venv)".

@@ -87,10 +87,10 @@ Notebooks store their outputs, so editing the same notebook on both machines wit
 - The dataset is about 460 MB. It is ignored by git (`.gitignore`), so it will not be pushed. Each machine downloads its own copy the first time.
 - The download cells are safe to re-run: `!wget -nc` skips an existing file, and `!unzip -o` overwrites without the "replace? [y/n]" prompt that would otherwise hang the cell forever.
 - The Colab-only path `/content/zomato_dataset.csv` was changed to the relative `zomato_dataset.csv`. Use relative paths in new notebooks too, never `/content/...` or an absolute path, so they work on both machines.
-- `Session_5.ipynb` cell 72 downloads the assignment data with `gdown`. The file `assignment_dataset.csv` has about 1 million rows.
+- `02_Pandas_Basics_Session5.ipynb` cell 72 downloads the assignment data with `gdown`. The file `assignment_dataset.csv` has about 1 million rows.
 - The first load of a dataset can take a minute or more. That is normal.
 - `google.colab` imports and Drive mounting do not work locally. Replace them with a plain file path.
-- `Session_5.ipynb` cell 11 raises `ValueError: could not convert string to float: 'NEW'`. That is an intentional teaching error in the notebook, not a setup problem.
+- `02_Pandas_Basics_Session5.ipynb` cell 11 raises `ValueError: could not convert string to float: 'NEW'`. That is an intentional teaching error in the notebook, not a setup problem.
 
 ## Verified
 
