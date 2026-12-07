@@ -23,7 +23,7 @@ Open the notebooks in `notebooks/` in this order. Each notebook has a header cel
 | 07 | `07_GroupBy_from_scratch` | GroupBy | split-apply-combine, `sum`/`mean`, `size` vs `count`, `sort_values`, `idxmax`, two keys, `reset_index` vs `as_index=False`, `agg`, named aggregation | `products.csv` |
 | 08 | `08_GroupBy_filter_G3` | Group filter | `filter` on groups, keep groups by size or condition | `products.csv` |
 | 09 | `09_Apply_Vectorization_Sprint` | apply and speed | `Series.apply`, `axis=1`, vectorization vs apply, lazy execution, `str.split` | `orders.csv`, `products.csv` |
-| 10 | `10_Pivot_Melt_Part2` | Reshaping | groupby vs `pivot_table`, Series vs DataFrame after groupby, `melt` wide to long, top N years, random seed | `sales.csv`, dummy data |
+| 10 | `10_Pivot_Melt` | Reshaping | groupby vs `pivot_table`, Series vs DataFrame after groupby, `melt` wide to long, top N years, random seed | `sales.csv`, dummy data |
 | 11 | `11_Visualization_class` | Univariate and bivariate plots | histogram, boxplot, bins, skew, countplot vs barplot, scatter, line plot | `products.csv` |
 | 11b | `11b_Visualization_DA3_merged` | Visualization class notes (merged) | seaborn gallery, KDE, dates on the x-axis, outliers, correlation vs causation | `df_amazon.csv` |
 | 12 | `12_Multivariate_Part4` | Multivariate analysis | IQR and outlier fences, covariance vs correlation, correlation vs causation, heatmap colours, pairplot, hue subplots, stacked plots | Google Drive Amazon data, `monthly_ratings.csv` |
