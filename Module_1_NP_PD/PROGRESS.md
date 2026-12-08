@@ -40,3 +40,15 @@ After each lesson, explain these in one sentence each, without looking:
 - Learned: single bracket gives Series, double bracket or reset_index or as_index=False gives DataFrame; `sort_index()` sorts rows, `sort_index(axis=1)` sorts columns (groupby and pivot_table already sort the index); pivot_table args and groupby vs pivot_table. Revision notes are in the notebook (IMPORTANT NOTE and Revision summary cells).
 - Still pending: 11_Visualization_class.ipynb V1 Q3-Q6 (Q1, Q2 done), then V2, V3; everything in "Next, in order" above.
 - 2026-12-03 later: learner wrote the pivot_table solution (`pd.pivot_table(sales_data, index="Region", values="Sales", aggfunc="sum", fill_value=0)`), correct. Groupby cell in the notebook was empty when saved.
+
+## Update 2026-12-07: quiz problems 9-14 and revision notes
+- 99_My_Quiz_Problems.ipynb: Problems 9 to 14 added (boxplot by group, P(intermediate) with mutually exclusive cohorts, plot-type matching, pairplot plus correlation heatmap, two-ball simulation, revenue bar plot).
+- Learned: sample space, the simulation recipe (experiment, rules, event, counter, estimate), reading a pairplot (row = y, column = x, diagonal = KDE), correlation vs pairplot, figure-level vs axes-level seaborn (plt.figure() before a heatmap), `:.2f` vs round, labels must be readable text ("Date", not `date`).
+- Pending: resubmit Problem 14 with the fixed labels, write own solutions in the Problem 13 and 14 cells, then 11_Visualization_class.ipynb V1 Q3-Q6, V2, V3.
+
+## Update 2026-12-08: probability rules, 13b cleanup, 14b teacher's notes
+- 13b_Probability.ipynb reordered: header, class notes (Sachin data), Lesson 2 with Q1-Q8 (still empty), then a Quiz problems section (balls question, Maths/Physics quiz with step-by-step solution, at least one vs exactly one note). A∩B picture now sits above the addition-rule cell. Runs top to bottom without errors.
+- 14b_Probability_Rules_Bayes_Notes.ipynb added from the teacher's Colab notes: addition and multiplication rules, marginal vs joint, conditional probability, Bayes, tree diagram, doubts. Row added to STUDY_MAP.md.
+- Learned: union is not "common" (common = intersection); at least one = union, exactly one = union minus both, neither = 1 - union.
+- Pending: explanations the learner asked for in 13b (why AND to OR gives the union, multiplication rule with independent vs dependent example, P(A and B) = P(A) x P(B given A) example, the 20.27% note); solve the quiz question from the lost screenshot (10:23:17 AM, paste the text); Q1-Q8 in 13b; then the older pending items above.
+- Screenshots in macOS TemporaryItems cannot be read. Paste images into chat or save them to Desktop.
