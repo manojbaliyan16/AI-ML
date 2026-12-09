@@ -28,7 +28,7 @@ Open the notebooks in `notebooks/` in this order. Each notebook has a header cel
 | 11b | `11b_Visualization_DA3_merged` | Visualization class notes (merged) | seaborn gallery, KDE, dates on the x-axis, outliers, correlation vs causation | `df_amazon.csv` |
 | 12 | `12_Multivariate_Part4` | Multivariate analysis | IQR and outlier fences, covariance vs correlation, correlation vs causation, heatmap colours, pairplot, hue subplots, stacked plots | Google Drive Amazon data, `monthly_ratings.csv` |
 | 13 | `13_Probability` | Probability | probability = favourable / total, complement, sample space, event types, intersection, union, complement on the Sachin ODI data | `Sachin_ODI.csv` |
-| 13b | `13b_Probability` | Probability, Part 2 | classical, marginal, joint and conditional probability, multiplication rule, independent vs dependent events, `pd.crosstab` with `normalize` | `Sachin_ODI.csv` |
+| 13b | `13b_Probability` | Probability, Part 2 | classical, marginal, joint and conditional probability, multiplication rule, independent vs dependent events, `pd.crosstab` with `normalize`, counting basics (multiply the choices, "at least one" = total - none) | `Sachin_ODI.csv` |
 | 14b | `14b_Probability_Rules_Bayes_Notes` | Probability rules and Bayes (teacher's notes) | addition rule, multiplication rule, marginal vs joint, conditional probability (apple bucket), Bayes' theorem, tree diagram, doubts (concat vs outer merge for union, keywords and, or, neither, given) | `Sachin_ODI.csv` |
 | 99 | `99_My_Quiz_Problems` | Practice problems | pivot, apply with `axis=1`, merge types, group filter | small tables |
 
