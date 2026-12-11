@@ -52,3 +52,10 @@ After each lesson, explain these in one sentence each, without looking:
 - Learned: union is not "common" (common = intersection); at least one = union, exactly one = union minus both, neither = 1 - union.
 - Pending: explanations the learner asked for in 13b (why AND to OR gives the union, multiplication rule with independent vs dependent example, P(A and B) = P(A) x P(B given A) example, the 20.27% note); solve the quiz question from the lost screenshot (10:23:17 AM, paste the text); Q1-Q8 in 13b; then the older pending items above.
 - Screenshots in macOS TemporaryItems cannot be read. Paste images into chat or save them to Desktop.
+
+## Update 2026-12-09: probability practice, 13 reorder, 13b explanations and Bayes problems
+- 13_Probability.ipynb reordered: Part 1 class notes (syllabus, use cases, coin simulation, dataset, terminology, events), Part 2 practice (Lesson 1, Q1-Q8). Q1-Q8 answers checked: Q3 comment, Q6 sum check and Q7 sum/most likely/comment still to write.
+- 13b_Probability.ipynb: added explanations for AND vs OR (union), multiplication rule (independent vs dependent, tree diagrams, P(A and B) = P(A) x P(B given A)), the independent-or-dependent test with 5 examples, the 20.27% note with a code check, a counting basics lesson (slots, multiply, at least one = total - none), and quiz solutions: T-shirt returns, telecom manager (total probability + Bayes), rare disease 99% with a detailed explanation, SQL and Excel.
+- Learned: pick count vs damaged count (2/5 means 2 damaged parcels among 5 in the box, not 2 picks); second pick denominator drops by one per pick already taken; conditional probability shrinks the sample space; Bayes = one route / all routes; machine Bayes function (loop over keys for the bottom number).
+- Pending: 13b Lesson 2 Q1-Q8 (empty), practice cell for the rare disease variant (P(D)=0.1), finish 13 Q3/Q6/Q7 comments, then older items above. Function prob_machine_c_given_defective was solved in chat, not saved in a notebook.
+- Pushed to main up to commit 9abb8ba. This PROGRESS.md update is not committed.
