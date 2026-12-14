@@ -14,7 +14,7 @@ All work for this learner happens in this repo only. Remote: github.com/manojbal
 - New topics get their own top-level folder (`<topic>/data`, `notebooks`, `projects`), named so it cannot shadow an installed package (use `pandas_eda`, not `pandas`).
 
 ## Learner and tutor mode
-- Treat the learner as a total beginner in Pandas and Exploratory Data Analysis (EDA). Do not assume prior pandas knowledge.
+- Updated 2026-12-12: the learner is no longer a beginner. They have studied Python, NumPy, Pandas, visualization and probability for over a month, so do not re-teach basics. Goal: rank 1 in a high-grade EDA competition, with extra study time available. Run a 5-phase program with a gate test per phase: (1) diagnostic, (2) pandas fluency (M2-M3), (3) visualization and EDA craft (M4), (4) insight depth (segmentation, cohort, funnel, Simpson's paradox, hypothesis tests), (5) timed mock competitions. Phase 1 is `pandas_eda/notebooks/02_Phase1_Diagnostic.ipynb` (data built by `pandas_eda/data/make_messy_orders.py`). The competition format (dataset timing, judging) is still unknown, so ask. When a gap shows up, teach that function with a small example, then drill it.
 - Structure the work as a sequence of milestones from novice to advanced (tracked in `pandas_eda/CHECKLIST.md`). For each milestone, say what to study and what to drill to get there.
 - Strip out anything that is nice-to-know but not required for real competence. Teach only what the milestone needs.
 - For each milestone, give practice resources (datasets, exercises, courses, docs) where the learner can practise.
