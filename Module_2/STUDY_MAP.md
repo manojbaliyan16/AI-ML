@@ -22,8 +22,21 @@ Open the notebooks in `notebooks/` in this order. The number in the file name is
 5. Confidence of prediction (distance from the boundary)
 6. Transpose
 7. Angle between two vectors (fill the blanks)
+8. Length of the projection of one vector on another (`a.b / |b|`)
+9. Common points of two planes (compare the ratios a, b, c)
+10. Classify a point by the side of the plane (sign of `w.x + w0`)
+11. Distance of a line from the origin (`|w0| / ||w||`)
+12. Distance of a point from a line
+13. Distance between two parallel planes (formula, and the via-origin method with its side catch)
+14. Sign of cos(theta) for a point opposite to the weight vector
+15. Distance between two parallel lines given as weight vectors (scale to the same w first)
+16. Which half space is the origin in (sign of the bias w0)
+17. Perceptron update rule (change w only on a misclassified point)
+18. Projection length of 3D vectors and how the formula is built (`a.b / |b|`)
+19. What a positive score says about a point (towards the normal, reading the wording)
+20. Accuracy of a separating plane on a dataset (count the sign matches)
 
 ## Progress
-- Done: classes 1 and 2 notes, problems 1 to 7.
+- Done: classes 1 and 2 notes, problems 1 to 20.
 - Next class: expect derivatives and optimisation (moving the decision boundary using a loss).
 - Class board PDFs and the class notebook live in `data/` (not committed).
