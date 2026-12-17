@@ -13,6 +13,7 @@ Open the notebooks in `notebooks/` in this order. The number in the file name is
 | 01 | `01_Linear_Algebra_1_Notes.ipynb` | Class 1: why maths for ML, features and target, regression vs classification, decision boundaries, lines, planes, halfspaces, vectors and norms, manual optimisation |
 | 02 | `02_Linear_Algebra_1_Problems.ipynb` | Practice problems, one section each (see list below) |
 | 03 | `03_Linear_Algebra_Class2_Notes.ipynb` | Class 2: decision boundary in code, halfspaces, vectors, L1 and L2 norms, matrix multiplication, dot product, cosine similarity, link to coordinate geometry |
+| 04 | `04_Linear_Algebra_Class3_Notes.ipynb` | Class 3: trigonometry, unit vector, vector projection, shifting a line (bias), weight vector perpendicular to the line, distance from origin to a line, point to line, between parallel lines, halfspaces and signed distance, SVM margin link |
 
 ## Problems in notebook 02
 1. Two lines: parallel, perpendicular or crossing (compare slopes)
@@ -37,6 +38,6 @@ Open the notebooks in `notebooks/` in this order. The number in the file name is
 20. Accuracy of a separating plane on a dataset (count the sign matches)
 
 ## Progress
-- Done: classes 1 and 2 notes, problems 1 to 20.
-- Next class: expect derivatives and optimisation (moving the decision boundary using a loss).
+- Done: classes 1, 2 and 3 notes, problems 1 to 20.
+- Next class: expect the perceptron (finding misclassified points and nudging `w` and `w0`), then derivatives and optimisation.
 - Class board PDFs and the class notebook live in `data/` (not committed).
