@@ -8,7 +8,7 @@ All work for this learner happens in this repo only. Remote: github.com/manojbal
   - `data/` datasets, never committed (only `.gitkeep` is tracked). `data/amazon_data4/` is the working copy; `data/downloads/` holds raw zips and stray copies. From a notebook in `notebooks/` read data as `../data/amazon_data4/orders.csv`.
   - `docs/` pre-reads and class documents
 - `Module_2/` Linear Algebra for ML (live class track)
-  - `notebooks/` `01_Linear_Algebra_1_Notes` (class 1 revision notes), `02_Linear_Algebra_1_Problems` (every practice problem discussed, one section each), `03_Linear_Algebra_Class2_Notes` (class 2 notes). `Module_2/STUDY_MAP.md` is the index, a new notebook takes the next number and gets a row there.
+  - `notebooks/` `01_Linear_Algebra_1_Notes` (class 1 revision notes), `02_Linear_Algebra_Concepts` (concepts and worked examples behind the practice problems, no questions), `03_Linear_Algebra_Class2_Notes` (class 2 notes), `04_Linear_Algebra_Class3_Notes`, `05_Linear_Algebra_Class4_PreRead`, `06_Linear_Algebra_Practice_By_Class` (every practice problem, grouped by class, new problems go here). `Module_2/STUDY_MAP.md` is the index, a new notebook takes the next number and gets a row there.
   - `data/` class board PDFs, the class notebook and `fruits.csv`, never committed
 - `case_study/E-commerce/` Scaler E-commerce Marketing and Sales case study. `notebooks/notebook.ipynb` is the solution notebook (Stage 0 done), `LEARNER_NOTES.md` the revision notes, `data/` never committed. Author each new stage locally first, then the learner imports it into Scaler.
 - `python/`, `numpy/` topic folders (currently empty placeholders)
